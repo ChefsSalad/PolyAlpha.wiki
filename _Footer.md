@@ -1,6 +1,32 @@
-## Interface Design & Optimization
+# Demo
+### Member: **[Member Name]**
 
-- [ ] Discuss performance issues (point 1) with CC and propose solutions
-- [ ] Add train/predict mode switching functionality (point 6)
-- [x] Implement model weight saving capability (related to point 6)
-- [x] Design model library display to show only model names (point 3)
+- **Today's Progress:**
+  - Completed tasks:
+    - Task 1: Description of completed task.
+    - Task 2: Description of completed task.
+  - Challenges faced:
+    - Challenge 1: Brief explanation of the challenge.
+    - Challenge 2: Brief explanation of the challenge.
+
+- **Plans for Tomorrow:**
+  - Task 1: Description of task to be done.
+  - Task 2: Description of task to be done.
+
+---
+
+### Member: **[Member Name]**
+
+- **Today's Progress:**
+  - Completed tasks:
+    - Task 1: Description of completed task.
+    - Task 2: Description of completed task.
+  - Challenges faced:
+    - Challenge 1: Brief explanation of the challenge.
+    - Challenge 2: Brief explanation of the challenge.
+
+- **Plans for Tomorrow:**
+  - Task 1: Description of task to be done.
+  - Task 2: Description of task to be done.
+
+---
