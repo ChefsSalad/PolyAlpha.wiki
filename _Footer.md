@@ -12,16 +12,9 @@
 - **下一个工作日计划:**
   - 任务 1: maa的bactrader的拓展
   - 任务 2: 初步的多因子实验
-
+----
 ### 成员: **张洵**
 
-- **Today's Progress:**
-  - Completed tasks:
-    - Task 1: Description of completed task.
-    - Task 2: Description of completed task.
-  - Challenges faced:
-    - Challenge 1: Brief explanation of the challenge.
-    - Challenge 2: Brief explanation of the challenge.
 - **今日KPI:**
   - 完成任务:
     - 任务 1: TUshare 数据爬取：技术面：成交量 持仓量;基本面：升贴水 仓单量 结算价 
